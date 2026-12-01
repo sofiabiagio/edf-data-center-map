@@ -1,4 +1,4 @@
-folium==0.20.0
+folium==1.0.0
 geopandas==1.0.1
 pandas==2.3.3
 Shapely==2.0.7
